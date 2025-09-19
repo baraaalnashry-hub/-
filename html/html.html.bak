@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>كلية الحاسوب</title>
+  <link rel="stylesheet" href="../css/css.css">
+</head>
+<body>
+
+  <!-- خلفية فيديو -->
+  <div class="video-background">
+    <video autoplay muted loop>
+      <source src="video.mp4" type="video/mp4">
+      متصفحك لا يدعم تشغيل الفيديو
+    </video>
+    <div class="overlay">
+      <h1>كلية الحاسوب</h1>
+    </div>
+  </div>
+
+  <!-- القائمة العلوية -->
+  <header>
+    <nav class="top-nav">
+      <ul>
+        <li><a href="#">الصفحة الرئيسية</a></li>
+        <li><a href="https://sar.su.edu.ye/getes/6">إذا كنت طالب اضغط هنا</a></li>
+        <li><a href="استفسارات.html">استفسارات</a></li>
+        <li class="search-box">
+          <input type="text" placeholder="بحث">
+          <button>بحث</button>
+        </li>
+        
+      </ul>
+    </nav>
+  </header>
+
+  <!-- التخصصات -->
+  <section class="cards-section">
+    <h2>التخصصات</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="it.jpg" alt="تقنية المعلومات">
+        <h3><a href="تخصصات.html">تقنية المعلومات</a></h3>
+      </div>
+      <div class="card">
+        <img src="cs.jpg" alt="علوم الحاسوب">
+        <h3>علوم الحاسوب</h3>
+      </div>
+      <div class="card">
+        <img src="is.jpg" alt="نظم المعلومات">
+        <h3>نظم المعلومات</h3>
+      </div>
+    </div>
+  </section>
+
+  <!-- الدكاترة -->
+  <section class="cards-section">
+    <h2>الدكاترة</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="doc1.jpg" alt="دكتور 1">
+        <h3>د. أحمد</h3>
+      </div>
+      <div class="card">
+        <img src="doc2.jpg" alt="دكتور 2">
+        <h3>د. سعاد</h3>
+      </div>
+      <div class="card">
+        <img src="doc3.jpg" alt="دكتور 3">
+        <h3>د. خالد</h3>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
